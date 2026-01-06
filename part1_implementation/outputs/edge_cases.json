@@ -1,0 +1,50 @@
+[
+  {
+    "text": "I loved the movie.",
+    "pred": 1,
+    "probs": [
+      0.009004875086247921,
+      0.9909951090812683
+    ]
+  },
+  {
+    "text": "I hated the movie.",
+    "pred": 0,
+    "probs": [
+      0.9731584191322327,
+      0.02684156596660614
+    ]
+  },
+  {
+    "text": "Not bad, but not great either.",
+    "pred": 0,
+    "probs": [
+      0.9680187106132507,
+      0.03198125585913658
+    ]
+  },
+  {
+    "text": "This was fine.",
+    "pred": 1,
+    "probs": [
+      0.0075963991694152355,
+      0.9924036264419556
+    ]
+  },
+  {
+    "text": "The plot was good, but the acting was terrible.",
+    "pred": 0,
+    "probs": [
+      0.9838283061981201,
+      0.016171714290976524
+    ]
+  },
+  {
+    "text": "Absolutely not worth the time.",
+    "pred": 0,
+    "probs": [
+      0.9862837791442871,
+      0.013716261833906174
+    ]
+  }
+]

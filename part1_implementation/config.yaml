@@ -1,0 +1,50 @@
+seed: 42
+
+paths:
+  output_dir: part1_implementation/outputs
+  checkpoint_dir: part1_implementation/checkpoints
+  log_dir: part1_implementation/runs
+  attention_dir: part1_implementation/outputs/attn
+  error_analysis_path: part1_implementation/outputs/error_analysis.json
+  edge_case_path: part1_implementation/outputs/edge_cases.json
+
+model:
+  name: distilbert-base-uncased
+  num_labels: 2
+  max_length: 64
+
+training:
+  batch_size: 8
+  num_epochs: 2
+  learning_rate: 2e-5
+  weight_decay: 0.01
+  warmup_steps: 0
+  max_grad_norm: 1.0
+  early_stopping_patience: 2
+  log_every_n_steps: 5
+  save_best_only: true
+  resume_from_checkpoint: false
+  max_train_samples: 10000
+  max_val_samples: 872
+
+regularization:
+  word_dropout_prob: 0.05
+
+ablation:
+  disable_word_dropout: true
+
+logging:
+  use_tensorboard: true
+
+attention:
+  max_examples: 3
+  layer: -1
+  average_heads: true
+
+edge_cases:
+  - "I loved the movie."
+  - "I hated the movie."
+  - "Not bad, but not great either."
+  - "This was fine."
+  - "The plot was good, but the acting was terrible."
+  - "Absolutely not worth the time."
